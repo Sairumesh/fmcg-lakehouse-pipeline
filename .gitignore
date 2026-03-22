@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+
+# Python/Jupyter artifacts
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Virtual environments & env vars
+.venv/
+.env
+.env.*
+
+# Local data and generated outputs
+0_data/
+resources/tmp/
+*.log
